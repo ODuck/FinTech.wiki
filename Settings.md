@@ -1,4 +1,3 @@
----
 ## 비트코인 지갑 생성  
 
 - https://wallet.cloudwallet.io/ 에서 회원가입 후 지갑 생성 가능
@@ -29,7 +28,8 @@
     
     import './main.html';
     
-    var accessKey = "YOUR_COINSTACK_ACCESS_KEY"; // https://dashboard.blocko.io/manage/api_keys/ 에서 키 발급
+    // https://dashboard.blocko.io/manage/api_keys/ 에서 키 발급
+    var accessKey = "YOUR_COINSTACK_ACCESS_KEY"; 
     var secretKey = "YOUR_COINSTACK_SECRET_KEY";
     var client = new CoinStack(accessKey, secretKey);
     
