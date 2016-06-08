@@ -7,11 +7,13 @@
 
 - https://www.meteor.com/install/ 에서 meteor 다운 후 설치
 - 명령 프롬프트(cmd) 실행
-- cd c:\ (폴더 변경 가능)
-- meteor create sdk
-- cd sdk
-- meteor add shepelt:coinstack
-- meteor run
+~~~
+    cd C:\   
+    meteor create sdk  
+    cd sdk  
+    meteor add shepelt:coinstack  
+    meteor run  
+~~~
 - 웹브라우저에서 localhost:3000 주소로 이동하여 동작하는지 확인
 
 ## 예제 소스 실행방법  
